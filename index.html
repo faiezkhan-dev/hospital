@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hospital Token Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Homepage -->
+    <header class="hospital-header">
+
+        <h1 id="hospitalName">Your Hospital Name</h1>
+
+        <div class="hospital-info">
+            <p>
+                <strong>Contact:</strong>
+                <span id="hospitalPhone">Add contact number</span>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <span id="hospitalEmail">Add hospital email</span>
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                <span id="hospitalLocation">Add hospital location</span>
+            </p>
+        </div>
+
+        <button class="check-token-btn" id="checkTokenBtn">
+            Check Token
+        </button>
+
+    </header>
+
+
+    <!-- Departments Section -->
+    <main>
+
+        <section class="departments">
+
+    <h2>Our Departments</h2>
+
+    <div class="department-list">
+
+        <button class="department-btn"
+                onclick="openDepartment('General Medicine')">
+            General Medicine <span>→</span>
+        </button>
+
+        <button class="department-btn"
+                onclick="openDepartment('Cardiology')">
+            Cardiology <span>→</span>
+        </button>
+
+        <button class="department-btn"
+                onclick="openDepartment('Orthopedics')">
+            Orthopedics <span>→</span>
+        </button>
+
+        <button class="department-btn"
+                onclick="openDepartment('Dermatology')">
+            Dermatology <span>→</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+        <!-- About Hospital Section -->
+        <section class="about-hospital">
+
+            <h2>About Our Hospital</h2>
+
+            <p>
+                Welcome to our hospital. Our goal is to make
+                appointment booking easier and more convenient
+                for patients.
+
+                Patients can explore departments, find doctors,
+                and book appointment tokens online without
+                unnecessary waiting.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Check Token Popup -->
+    <div class="modal" id="tokenModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn"
+                    id="closeModal"
+                    aria-label="Close">
+                &times;
+            </button>
+
+            <h2>Check Your Token</h2>
+
+            <p>Enter your registered mobile number.</p>
+
+            <form id="tokenForm">
+
+                <label for="mobile">
+                    Mobile Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder="Enter 10-digit mobile number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    inputmode="numeric"
+                    required
+                >
+
+                <button type="submit" class="submit-btn">
+                    Submit
+                </button>
+
+            </form>
+
+            <div id="tokenResult" aria-live="polite"></div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026 Your Hospital Name. All rights reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

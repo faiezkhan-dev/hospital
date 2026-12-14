@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Booking Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="booking-container">
+        <a href="javascript:history.back()" class="back-link">
+            ← Go Back
+        </a>
+        <div class="booking-card">
+            <h1>Booking Appointment</h1>
+            <p class="booking-subtitle">
+                Enter your details to book a token.
+            </p>
+            <p>
+                <strong>Department:</strong>
+                <span id="bookingDepartment"></span>
+            </p>
+            <p>
+                <strong>Doctor:</strong>
+                <span id="bookingDoctor"></span>
+            </p>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="patientName">
+                        Patient Name
+                    </label>
+                    <input
+                        type="text"
+                        id="patientName"
+                        name="patientName"
+                        placeholder="Enter patient name"
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="age">
+                        Age
+                    </label>
+                    <input
+                        type="number"
+                        id="age"
+                        name="age"
+                        min="1"
+                        max="120"
+                        placeholder="Enter age"
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="gender">
+                        Gender
+                    </label>
+                    <select id="gender"
+                            name="gender"
+                            required>
+                        <option value="">
+                            Select gender
+                        </option>
+                        <option value="Male">
+                            Male
+                        </option>
+                        <option value="Female">
+                            Female
+                        </option>
+                        <option value="Other">
+                            Other
+                        </option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mobile">
+                        Mobile Number
+                    </label>
+                    <input
+                        type="tel"
+                        id="mobile"
+                        name="mobile"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        inputmode="numeric"
+                        placeholder="Enter 10-digit mobile number"
+                        required
+                    >
+                </div>
+                <button type="submit" class="submit-btn">
+                    Submit & Book Token
+                </button>
+            </form>
+        </div>
+    </main>
+    <!-- Token Confirmation Popup -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <h2>Appointment Submitted</h2>
+            <p>Your demonstration token number is:</p>
+            <div class="confirmation-token" id="assignedToken">
+                --
+            </div>
+            <p id="confirmationMessage"></p>
+            <button
+                type="button"
+                class="submit-btn"
+                id="closeConfirmation">
+                Close
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

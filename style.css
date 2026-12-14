@@ -1,0 +1,515 @@
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F8FB;
+    color: #263746;
+    line-height: 1.6;
+}
+
+
+/* Hospital Header */
+
+.hospital-header {
+    background-color: #FFFFFF;
+    padding: 30px 8%;
+    border-bottom: 1px solid #DCE5EB;
+    position: relative;
+}
+
+.hospital-header h1 {
+    text-align: center;
+    color: #12304A;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.hospital-info p {
+    margin: 8px 0;
+    color: #526474;
+}
+
+
+/* Check Token Button */
+
+.check-token-btn {
+    position: absolute;
+    top: 35px;
+    right: 8%;
+
+    background-color: #E0A43B;
+    color: #FFFFFF;
+
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.check-token-btn:hover {
+    background-color: #C88B23;
+    transform: translateY(-2px);
+}
+
+
+/* Departments */
+
+.departments {
+    padding: 35px 8%;
+}
+
+.departments h2 {
+    color: #12304A;
+    margin-bottom: 22px;
+}
+
+.department-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 420px;
+}
+
+.department-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding: 17px 20px;
+
+    background-color: #087F8C;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 17px;
+    font-weight: bold;
+    text-align: left;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.department-btn span {
+    font-size: 23px;
+}
+
+.department-btn:hover {
+    background-color: #066570;
+    transform: translateX(5px);
+}
+
+
+/* About Hospital */
+
+.about-hospital {
+    background-color: #FFFFFF;
+    padding: 30px 8%;
+    margin-top: 15px;
+    border-top: 1px solid #DCE5EB;
+}
+
+.about-hospital h2 {
+    color: #12304A;
+    margin-bottom: 15px;
+}
+
+.about-hospital p {
+    color: #526474;
+    max-width: 900px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #526474;
+    font-size: 14px;
+}
+
+
+/* Popup Background */
+
+.modal {
+    display: none;
+
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+
+    background-color: rgba(18, 48, 74, 0.65);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* Popup Box */
+
+.modal-content {
+    position: relative;
+
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 420px;
+
+    padding: 30px;
+    border-radius: 14px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h2 {
+    color: #12304A;
+    margin-bottom: 10px;
+}
+
+.modal-content p {
+    color: #526474;
+    margin-bottom: 20px;
+}
+
+
+/* Close Button */
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    font-size: 28px;
+    color: #526474;
+
+    cursor: pointer;
+}
+
+
+/* Form */
+
+.modal-content label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #DCE5EB;
+    border-radius: 7px;
+
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.modal-content input:focus {
+    outline: 2px solid #087F8C;
+    border-color: transparent;
+}
+
+
+/* Submit Button */
+
+.submit-btn {
+    width: 100%;
+    padding: 13px;
+
+    background-color: #087F8C;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #066570;
+}
+
+
+/* Result Message */
+
+#tokenResult {
+    margin-top: 18px;
+    color: #12304A;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .hospital-header {
+        padding: 25px 6%;
+    }
+
+    .hospital-header h1 {
+        font-size: 25px;
+        margin-bottom: 20px;
+        padding-top: 45px;
+    }
+
+    .check-token-btn {
+        top: 15px;
+        right: 6%;
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .departments {
+        padding: 25px 6%;
+    }
+
+    .department-btn {
+        font-size: 15px;
+    }
+
+    .about-hospital {
+        padding: 25px 6%;
+    }
+
+    .modal-content {
+        padding: 25px 20px;
+    }
+}
+
+/* Department Page Header */
+
+.department-header {
+    background: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 1px solid #DCE5EB;
+}
+
+.department-header h1 {
+    color: #12304A;
+    margin-top: 20px;
+}
+
+.department-header > p {
+    color: #526474;
+}
+
+
+/* Back Link */
+
+.back-link {
+    display: inline-block;
+    color: #087F8C;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Department Main Container */
+
+.department-container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+
+/* Live Token Card */
+
+.live-token-card {
+    background: #E8F6F5;
+    border: 1px solid #B9E2DE;
+    border-radius: 14px;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+.live-token-card h2 {
+    color: #12304A;
+    margin-bottom: 10px;
+}
+
+.live-token-number {
+    color: #087F8C;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.live-status {
+    color: #526474;
+}
+
+
+/* Doctor Section */
+
+.doctors-section h2 {
+    color: #12304A;
+    margin-bottom: 20px;
+}
+
+.doctor-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.doctor-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 22px;
+    background: #FFFFFF;
+
+    border: 1px solid #DCE5EB;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px rgba(18, 48, 74, 0.05);
+}
+
+.doctor-details h3 {
+    color: #12304A;
+    margin-bottom: 8px;
+}
+
+.doctor-details p {
+    color: #526474;
+    margin: 4px 0;
+}
+
+.doctor-card .submit-btn {
+    width: auto;
+    min-width: 155px;
+    padding: 12px;
+}
+
+
+/* Booking Page */
+
+.booking-container {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.booking-card {
+    background: #FFFFFF;
+    padding: 30px;
+    margin-top: 20px;
+
+    border: 1px solid #DCE5EB;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(18, 48, 74, 0.07);
+}
+
+.booking-card h1 {
+    color: #12304A;
+    margin-bottom: 8px;
+}
+
+.booking-subtitle {
+    color: #526474;
+    margin-bottom: 22px;
+}
+
+.booking-card > p {
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.form-group {
+    margin-top: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #263746;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #DCE5EB;
+    border-radius: 7px;
+
+    background: #FFFFFF;
+    color: #263746;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #087F8C;
+    border-color: transparent;
+}
+
+.booking-card .submit-btn {
+    margin-top: 25px;
+}
+
+
+/* Confirmation Token */
+
+.confirmation-token {
+    background: #E8F6F5;
+    color: #087F8C;
+
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+
+    padding: 18px;
+    margin: 20px 0;
+
+    border-radius: 10px;
+}
+
+
+/* Small Screen Layout */
+
+@media (max-width: 600px) {
+
+    .department-container {
+        margin: 20px auto;
+        padding: 0 14px;
+    }
+
+    .department-header {
+        padding: 25px 15px;
+    }

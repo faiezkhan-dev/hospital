@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Hospital Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="department-header">
+        <a href="index.html" class="back-link">
+            ← Back to Home
+        </a>
+        <h1 id="departmentName">
+            General Medicine
+        </h1>
+        <p id="departmentHindi">
+            सामान्य चिकित्सा विभाग
+        </p>
+    </header>
+    <main class="department-container">
+        <!-- Live Token -->
+        <section class="live-token-card">
+            <h2>Live Token Update</h2>
+            <p>Currently Serving Token</p>
+            <div class="live-token-number" id="liveToken">
+                --
+            </div>
+            <p class="live-status" id="liveStatus">
+                Live status will appear here
+            </p>
+        </section>
+        <!-- Doctors -->
+        <section class="doctors-section">
+            <h2>Our Doctors</h2>
+            <div id="doctorList" class="doctor-list">
+                <!-- Doctor cards are created using JavaScript -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Hospital Token Booking System</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
